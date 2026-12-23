@@ -1,0 +1,7 @@
+*
+!Dockerfile
+!main.tf
+!backend.tf
+!.terraform.lock.hcl
+!generate_names.py
+!run.sh
